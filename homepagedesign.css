@@ -1,0 +1,140 @@
+        @import url('https://fonts.cdnfonts.com/css/spiderman');
+        * {
+            font-family: 'Spiderman', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: white;
+        }
+        
+        a {
+            text-decoration: none;
+            transition: all .4s ease;
+        }
+        
+        a:hover {
+            color: red;
+            text-shadow: 3px 5px 6px rgb(0, 0, 0);
+            font-size: 70px;
+        }
+        
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background: url("minimalist-spiderman-3840x2160.jpg") no-repeat center/cover;
+        }
+        
+        .con {
+            width: 90%;
+            height: 640px;
+        }
+        
+        header {
+            display: flex;
+            align-items: center;
+            padding: 10px;
+            width: 100%;
+            justify-content: flex-end;
+        }
+        
+        .logo {
+            font-size: 80px;
+            margin-left: 7%;
+            margin-top: 50px;
+        }
+        
+        ul {
+            width: 40%;
+            list-style: none;
+            display: flex;
+            justify-content: space-evenly;
+            font-size: 25px;
+            letter-spacing: 1px;
+        }
+        
+        h1 {
+            font-size: 100px;
+            position: absolute;
+            top: 30%;
+            left: 68%;
+            text-align: center;
+            letter-spacing: 5px;
+            background-color: rgba(4, 0, 0, 0.037);
+            transition: all .6s ease;
+        }
+        
+        p {
+            position: absolute;
+            left: 68%;
+            bottom: 19%;
+            width: 23%;
+            letter-spacing: 1px;
+            font-size: 17px;
+            transition: all .4s ease;
+            font-family: monospace
+        }
+        
+        h1:hover {
+            transform: rotate(360deg);
+            background-color: transparent;
+            backdrop-filter: blur(12px);
+        }
+        
+        p:hover {
+            color: rgb(11, 5, 5);
+            background-color: rgb(255, 255, 255);
+            border-radius: 10px;
+        }
+        
+        @media (max-width:500px) {
+            body {
+                width: 500px;
+                background: url("minimalist-spiderman-3840x2160.jpg") no-repeat cnetr;
+                background-color: rgb(0, 0, 0);
+                position: relative;
+                font-size: 12px;
+                height: 1500px;
+            }
+            header {
+                display: block;
+            }
+            a {
+                position: absolute;
+                top: 2%;
+            }
+            p {
+                font-size: 14px;
+                position: absolute;
+                left: 2%;
+                right: 2%;
+                /* add this so it doesn’t go outside */
+                width: auto;
+                /* let browser calculate width */
+                height: auto;
+                word-wrap: break-word;
+                white-space: normal;
+                /* allow wrapping */
+                bottom: 10%;
+                line-height: 1.6;
+            }
+            h1 {
+                font-size: 45px;
+                position: absolute;
+                left: 20%;
+                top: 10%;
+                margin-left: 20px;
+                padding-left: 10px;
+                letter-spacing: 7px;
+            }
+            ul {
+                gap: 88px;
+            }
+            a:hover {
+                color: red;
+                text-shadow: 3px 5px 6px rgb(0, 0, 0);
+                font-size: 45px;
+            }
+        }
